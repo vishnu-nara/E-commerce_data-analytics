@@ -83,8 +83,11 @@ Using Power BI:
 - Business Insights and Interpretation
 - Analytical and Problem-Solving Skills
 
-# 👨‍💻 Author
+# DashBoard[Ecommers_Dashboard.pdf](https://github.com/user-attachments/files/36757805/Ecommers_Dashboard.pdf)
 
+
+
+# 👨‍💻 Author
 # Vishnu Vardhan Nara
 
 Data Analytics | Python | SQL | Power BI | Excel
